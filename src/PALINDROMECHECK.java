@@ -1,20 +1,37 @@
-import java.util.ArrayDeque;
-import java.util.Deque;class PALINDROMECHECK {
+import java.util.LinkedList;
+
+class PALINDROMECHECK {
+
+
     static void main() {
-        String input = "refer";
-        Deque<Character> deque = new ArrayDeque<>();
+
+
+        String input = "level";
+
+
+        LinkedList<Character> list = new LinkedList<>();
+
+
         for (char c : input.toCharArray()) {
-            deque.add(c);
+            list.add(c);
         }
+
+
         boolean isPalindrome = true;
-        while (deque.size() > 1) {
-            char first = deque.removeFirst();
-            char last = deque.removeLast();
+
+
+        while (list.size() > 1) {
+
+            char first = list.removeFirst();
+            char last = list.removeLast();
+
             if (first != last) {
                 isPalindrome = false;
                 break;
             }
         }
+
+
         System.out.println("Input : " + input);
         System.out.println("Is Palindrome : " + isPalindrome);
     }
