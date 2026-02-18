@@ -1,13 +1,14 @@
-public class PALINDROMECHECK {
-    public static void main(String[] args) {
-
-        // Display welcome message
-        System.out.println("Welcome to the Palindrome Checker Management System");
-
-        // Display version
-        System.out.println("Version : 1.0");
-
-        // Display system initialization message
-        System.out.println("System initialized successfully.");
+public class PALINDROMECHECK{
+        public static void main(String[] args) {
+            String input = "madam";
+            boolean isPalindrome = true;
+            for (int i = 0; i < input.length() / 2; i++) {
+                if (input.charAt(i) != input.charAt(input.length() - 1 - i)) {
+                    isPalindrome = false;
+                    break;
+                }
+            }
+            System.out.println("Input text: " + input);
+            System.out.println("Is it a Palindrome? : " + isPalindrome);
+        }
     }
-}
